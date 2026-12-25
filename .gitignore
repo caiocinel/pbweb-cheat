@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+
+# Config local (pode conter credenciais de proxy)
+pbweb-esp.json
+**/pbweb-esp.json
+
+# Logs
+*.log
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
